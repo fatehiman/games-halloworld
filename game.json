@@ -1,0 +1,7 @@
+{
+  "title": "Halloworld",
+  "slug": "halloworld",
+  "description": "A spooky Arcade-Physics platformer across 5 maps — float a wavy ghost, eat every treat (chocolate, cake, donut, lollipop, cake) to swipe to the next map, and dodge ever-nastier enemies. 3 lives, score, win screen. Mobile-ready with touch controls and synthesized sound.",
+  "emoji": "🎃",
+  "tags": ["phaser", "physics", "platformer", "5-levels", "mobile"]
+}
